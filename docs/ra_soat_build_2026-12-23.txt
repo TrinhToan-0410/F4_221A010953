@@ -1,0 +1,10 @@
+Formatted lib\main.dart
+Formatted 3 files (1 changed) in 0.05 seconds.
+Analyzing f4_danhba...                                          
+No issues found! (ran in 4.2s)
+00:00 +0: loading C:/dev/LTDD/f4_danhba/test/navigation_test.dart
+00:00 +0: C:/dev/LTDD/f4_danhba/test/navigation_test.dart: Không lưu số điện thoại chỉ có chữ
+00:03 +1: C:/dev/LTDD/f4_danhba/test/widget_test.dart: Tìm theo số điện thoại rồi mở đúng liên hệ
+00:03 +2: C:/dev/LTDD/f4_danhba/test/navigation_test.dart: Thêm, tìm, sửa và xóa liên hệ
+00:04 +3: C:/dev/LTDD/f4_danhba/test/navigation_test.dart: Rời form chưa lưu và ở lại
+00:06 +4: All tests passed!

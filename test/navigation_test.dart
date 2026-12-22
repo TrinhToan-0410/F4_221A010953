@@ -3,6 +3,17 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:f4_danhba/main.dart';
 
 void main() {
+  testWidgets('Không lưu số điện thoại chỉ có chữ', (t) async {
+    await t.pumpWidget(const MyApp());
+    await t.tap(find.byType(FloatingActionButton));
+    await t.pumpAndSettle();
+    await t.enterText(find.byType(TextFormField).at(0), 'Lien he moi');
+    await t.enterText(find.byType(TextFormField).at(1), 'abcdefghi');
+    await t.tap(find.text('Lưu'));
+    await t.pumpAndSettle();
+    expect(find.text('Số điện thoại không hợp lệ'), findsOneWidget);
+    expect(find.byType(ContactEditPage), findsOneWidget);
+  });
   testWidgets('Thêm, tìm, sửa và xóa liên hệ', (t) async {
     await t.pumpWidget(const MyApp());
     await t.tap(find.byType(FloatingActionButton));

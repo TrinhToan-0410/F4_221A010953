@@ -324,7 +324,11 @@ class _ContactEditPageState extends State<ContactEditPage> {
                 controller: _sdt,
                 keyboardType: TextInputType.phone,
                 decoration: const InputDecoration(labelText: 'Số điện thoại'),
-                validator: (v) => (v == null || v.trim().length < 9)
+                validator: (v) =>
+                    (v == null ||
+                        !RegExp(
+                          r'^\+?[0-9]{9,15}$',
+                        ).hasMatch(v.trim().replaceAll(RegExp(r'[\s()-]'), '')))
                     ? 'Số điện thoại không hợp lệ'
                     : null,
               ),
@@ -361,7 +365,7 @@ class AboutPage extends StatelessWidget {
         child: Padding(
           padding: EdgeInsets.all(24),
           child: Text(
-            'Lab F4 – Điều hướng đa màn hình\nNguyễn Văn A – 221A010953',
+            'Lab F4 – Điều hướng đa màn hình\nTrịnh Thanh Toàn – 221A010953',
             textAlign: TextAlign.center,
             style: TextStyle(fontSize: 18),
           ),
